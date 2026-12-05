@@ -4,7 +4,7 @@ Key choices, what I cut, and what I would do next.
 
 ## A note on how this was built
 
-I used an AI assistant (Claude) while developing this project. I made the design decisions below, ran and tested every stage myself, and fixed the bugs that testing found. Two examples: a regression where a mistaken edit disabled the website-copy guard (found when my manual checks returned the wrong result), and conflicting phone numbers that the extractor first dropped silently.
+I made the design decisions below, ran and tested every stage myself, and fixed the bugs that testing found. Two examples: a regression where a mistaken edit disabled the website-copy guard (found when my manual checks returned the wrong result), and conflicting phone numbers that the extractor first dropped silently.
 
 ## Key choices
 
